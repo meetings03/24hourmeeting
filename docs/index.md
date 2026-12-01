@@ -96,7 +96,7 @@ New to A.A.? Start with our <a href="https://sobrietyneversleeps.org/aa-primary-
 
 ## What to Expect When You Join This 24/7 Online A.A. Meeting on Zoom
 
-![Coffee cup](images/CoffeeCup.webp){ loading=lazy decoding=async width="400" height="373" }
+![Coffee cup](/images/CoffeeCup.webp?v=2){ loading=lazy decoding=async width="400" height="373" }
 
 *This 24/7 online A.A. meeting is an open Alcoholics Anonymous meeting. Everyone is welcome to listen. We ask that only alcoholics or those with a desire to stop drinking share.*
 
