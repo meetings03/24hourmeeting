@@ -10,7 +10,7 @@ Alcoholics Anonymous is not affiliated with any outside enterprise. Inclusion of
 
 ### Global Drug Treatment and Recovery Organizations
 
-- **World Health Organization (WHO)**: International guidance on substance use prevention, treatment, rehabilitation, and recovery. [https://www.who.int/health-topics/substance-use](https://www.who.int/health-topics/substance-use)
+- **World Health Organization (WHO)**: International guidance on substance use prevention, treatment, rehabilitation, and recovery. [International Standards for the Treatment of Drug Use Disorders](https://www.who.int/publications/i/item/international-standards-for-the-treatment-of-drug-use-disorders#:~:text=The%20International%20Standards%20for%20the%20Treatment%20of%20Drug,for%20drug%20use%20disorders%2C%20especially%20in%20less-resourced%20settings.)
 - **United Nations Office on Drugs and Crime (UNODC)**: Global drug treatment and rehabilitation resources. Supports evidence-based prevention, treatment, and recovery initiatives worldwide. [https://www.unodc.org/unodc/en/drug-prevention-and-treatment/](https://www.unodc.org/unodc/en/drug-prevention-and-treatment/)
 - **International Society of Addiction Medicine (ISAM)**: Professional organization focused on addiction medicine, treatment standards, and education. [https://isamweb.org](https://isamweb.org)
 
